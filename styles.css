@@ -76,7 +76,7 @@ body {
   margin-top: 6px;
 }
 
-/* svg é o nome da imagem da lixeira - nao quis criar uma classe pra ela */
+/* svg é o nome da imagem da lixeira - não quis criar uma classe pra ela */
 .task-item svg {
   background-color: #41b883;
   color: #fff;
@@ -99,4 +99,158 @@ body {
 
 .completed {
   text-decoration: line-through;
+}
+
+
+/* Tela de cadastro */
+
+.cadastro-container {
+  background-color: #fff;
+  width: 400px;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.cadastro-container h1 {
+  text-align: center;
+  color: #41b883;
+  margin-bottom: 10px;
+}
+
+.cadastro-container p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.cadastro-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.cadastro-container label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.cadastro-container input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #d1d3d4;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.cadastro-container input:focus {
+  outline: none;
+  border-color: #41b883;
+}
+
+.cadastro-container button {
+  padding: 12px;
+  background-color: #41b883;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.cadastro-container button:hover {
+  background-color: #369b6d;
+}
+
+.cadastro-container a {
+  color: #41b883;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+/* Tela de login */
+
+.login-container {
+  background-color: #fff;
+  width: 400px;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.login-container h1 {
+  text-align: center;
+  color: #41b883;
+  margin-bottom: 10px;
+}
+
+.login-container p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-container label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.login-container input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #d1d3d4;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.login-container input:focus {
+  outline: none;
+  border-color: #41b883;
+}
+
+.login-container button {
+  padding: 12px;
+  background-color: #41b883;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-container button:hover {
+  background-color: #369b6d;
+}
+
+.login-container a {
+  color: #41b883;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Campo do Olhinho */
+
+.login-container .senha-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-container .senha-container input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.login-container .senha-container span {
+  position: absolute;
+  right: 12px;
+  bottom: 26px;
+  cursor: pointer;
 }

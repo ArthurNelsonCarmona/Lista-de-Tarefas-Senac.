@@ -127,3 +127,15 @@ refreshTasksUsingLocalStorage();
 addTaskButton.addEventListener("click", () => handleAddTask());
 
 inputElement.addEventListener("change", () => handleInputChange());
+
+/* tentei fazer a função de mostrar senha mas nao consegui fazer funcionar*/
+/* const senha = document.getElementById("senha");
+const mostrarSenha = document.getElementById("mostrarSenha");
+
+mostrarSenha.addEventListener("click", function () {
+  if (senha.type === "password") {
+    senha.type = "text";
+  } else {
+    senha.type = "password";
+  }
+});*/
