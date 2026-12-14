@@ -57,6 +57,12 @@ body {
   padding: 12px;
   margin-left: 12px;
   cursor: pointer;
+  transition: 0.3s;
+  transition-timing-function: cubic-bezier(0.2, 1, 0.2, 1.4);
+}
+
+.nova-tarefa-botao:hover{
+  transform: scale(1.1);
 }
 
 .container-tarefas {
@@ -77,15 +83,19 @@ body {
 }
 
 /* svg é o nome da imagem da lixeira - não quis criar uma classe pra ela */
-.task-item svg {
+.task-item button {
+  border: none;
   background-color: #41b883;
   color: #fff;
   padding: 12px;
   border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  transition-timing-function: cubic-bezier(0.2, 1, 0.2, 1.4);
 }
 
-.task-item svg :hover {
-  cursor: pointer;
+.task-item button:hover {
+  transform: scale(1.1);
 }
 
 /* utilidades */

@@ -1,3 +1,5 @@
+
+
 const inputElement = document.querySelector(".nova-tarefa-input");
 const addTaskButton = document.querySelector(".nova-tarefa-botao");
 
@@ -22,9 +24,8 @@ const handleAddTask = () => {
   taskContent.addEventListener("click", () => handleClick(taskContent));
 
   // icone de lixeira tirado do fontawesome - nao esquecer desse site.
-  const deleteItem = document.createElement("svg");
-  deleteItem.classList.add("fa-solid");
-  deleteItem.classList.add("fa-trash");
+  const deleteItem = document.createElement("button");
+  deleteItem.innerText = " 🗑️ ";
 
   deleteItem.addEventListener("click", () =>
     handleDeleteClick(taskItemContainer, taskContent),
@@ -95,7 +96,7 @@ const updateLocalStorage = () => {
 const refreshTasksUsingLocalStorage = () => {
   const tasksFromLocalStorage = JSON.parse(localStorage.getItem("tasks"));
 
-  /* era pra guardar funcoes no local storage mas assim que essa funcao é colocada nao da mais pra adicionar tarefas novas
+  // era pra guardar funcoes no local storage mas assim que essa funcao é colocada nao da mais pra adicionar tarefas novas
   if (!tasksFromLocalStorage) return;
 
   for (const taks of tasksFromLocalStorage) {
@@ -119,7 +120,7 @@ const refreshTasksUsingLocalStorage = () => {
     taskItemContainer.appendChild(deleteItem);
 
     taskContainer.appendChild(taskItemContainer);
-  }*/
+  }
 };
 
 refreshTasksUsingLocalStorage();
